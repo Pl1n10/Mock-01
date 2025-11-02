@@ -1,0 +1,21 @@
+name: terraform-ci
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  tf-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.8.5
+      - name: Terraform FMT
+        run: terraform -chdir=terraform fmt -check
+      - name: Terraform Init (no backend creds required)
+        run: terraform -chdir=terraform init -input=false
+      - name: Terraform Validate
+        run: terraform -chdir=terraform validate

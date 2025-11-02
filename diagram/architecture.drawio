@@ -1,0 +1,69 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="AWS Architecture" id="aws-challenge-01">
+    <mxGraphModel dx="2590" dy="1523" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-1" value="🚀 Future Improvements" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="230" y="930" width="1382" height="153" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-2" value="⚖️ Application&#xa;Load Balancer" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="zcMcMhPmqJHVmD9ZsK7N-1">
+          <mxGeometry x="43" y="46" width="167" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-3" value="📈 Auto Scaling&#xa;Group (Multi-AZ)" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="zcMcMhPmqJHVmD9ZsK7N-1">
+          <mxGeometry x="260" y="46" width="180" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-4" value="📊 CloudWatch&#xa;Logs + Metrics" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="zcMcMhPmqJHVmD9ZsK7N-1">
+          <mxGeometry x="490" y="46" width="171" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-5" value="🔐 SSM Session&#xa;Manager" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="zcMcMhPmqJHVmD9ZsK7N-1">
+          <mxGeometry x="711" y="46" width="170" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-6" value="👤 IAM Instance&#xa;Profile" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="zcMcMhPmqJHVmD9ZsK7N-1">
+          <mxGeometry x="931" y="46" width="177" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-7" value="🐳 ECS/Fargate&#xa;Container Platform" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="zcMcMhPmqJHVmD9ZsK7N-1">
+          <mxGeometry x="1158" y="46" width="197" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-8" value="✅ Current Implementation" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="740" y="248" width="267" height="384" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-9" value="🌐 Internet" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="824" y="43" width="100" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-10" value="🔒 Security Group&#xa;SSH:22 | HTTP:80" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="777" y="273" width="193" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-11" value="🖥️ EC2 t3.micro&#xa;Amazon Linux 2023" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="775" y="401" width="197" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-12" value="🌐 Nginx :80&#xa;+ Dynamic HTML" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="785" y="529" width="178" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-13" value="📊 Displays:&#xa;• Instance ID&#xa;• Availability Zone" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="778" y="682" width="191" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-14" value="HTTP/SSH" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="zcMcMhPmqJHVmD9ZsK7N-9" target="zcMcMhPmqJHVmD9ZsK7N-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-15" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="zcMcMhPmqJHVmD9ZsK7N-10" target="zcMcMhPmqJHVmD9ZsK7N-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-16" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0.01;rounded=0;" edge="1" parent="1" source="zcMcMhPmqJHVmD9ZsK7N-11" target="zcMcMhPmqJHVmD9ZsK7N-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zcMcMhPmqJHVmD9ZsK7N-17" value="" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=0.5;exitY=1.01;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="zcMcMhPmqJHVmD9ZsK7N-12" target="zcMcMhPmqJHVmD9ZsK7N-13">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
